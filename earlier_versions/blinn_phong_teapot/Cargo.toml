@@ -1,0 +1,17 @@
+[package]
+name = "blinn_phong_teapot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glam = "0.30.4"
+minifb = "0.28.0"
+rayon = "1.10.0"
+tobj = "4.0.3"
+
+[profile.fast]
+inherits = "release"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

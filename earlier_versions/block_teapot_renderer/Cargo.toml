@@ -1,0 +1,25 @@
+[package]
+name = "block_teapot_renderer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glam = "0.30.4"
+minifb = "0.28.0"
+rayon = "1.10.0"
+tobj = "4.0.3"
+
+[profile.fast]
+inherits = "release"
+lto = true
+codegen-units = 1
+opt-level = 3
+panic = "abort"
+strip = true
+overflow-checks = false
+
+#[profile.release]
+#debug = true
+#
+#[profile.bench]
+#debug = true
